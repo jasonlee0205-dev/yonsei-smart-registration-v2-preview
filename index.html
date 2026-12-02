@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yonsei Smart Registration — Academic Prototype</title>
+  <meta name="description" content="Academic prototype for an Information Systems Planning project. All data are simulated.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2d62'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3ESR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to main content</a>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">SR</div>
+        <div>
+          <div class="brand-name">Smart Registration</div>
+          <div class="brand-sub">Yonsei ISP · academic prototype</div>
+        </div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="side-foot">
+        <button type="button" class="btn on-dark solid" data-act="guide-start">Guided demo</button>
+        <button type="button" class="btn on-dark" data-act="reset">Reset prototype</button>
+        <div class="side-note">All student, course, demand and allocation data are simulated. Not connected to any Yonsei system.</div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button type="button" class="btn on-dark sm" data-act="nav-toggle" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false" id="nav-toggle"></button>
+        <span class="t-name">Smart Registration</span>
+      </header>
+      <div class="disclaimer" role="note" id="disclaimer"></div>
+      <div id="study-bar-root"></div>
+      <div id="flow-root"></div>
+      <main class="content" id="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="guide-root"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <noscript><p style="padding:20px">This prototype needs JavaScript enabled.</p></noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/syllabi.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views/dashboard.js"></script>
+  <script src="js/views/planner.js"></script>
+  <script src="js/views/mileage.js"></script>
+  <script src="js/views/results.js"></script>
+  <script src="js/views/waitlist.js"></script>
+  <script src="js/views/final.js"></script>
+  <script src="js/views/admin.js"></script>
+  <script src="js/views/about.js"></script>
+  <script src="js/study.js"></script>
+  <script src="js/guide.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
